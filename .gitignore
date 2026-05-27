@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+dist/
+*.egg-info/
+
+# Node (viewer, if Electron)
+node_modules/
+dist/
+build/
+
+# Extracted WhatsApp data — never commit
+whatsapp_extracted/
+staging/
+
+# Secrets
+*.key
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
